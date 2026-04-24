@@ -41,7 +41,7 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCnR9NKNsKJSZ1LUxjAdXEctdA8agjVqZM',
+    apiKey: const String.fromEnvironment('FIREBASE_API_KEY'),  // CodeBuster: redacted hardcoded secret — set FIREBASE_API_KEY in env
     appId: '1:372550702977:web:98cbedd17ef04069a47a80',
     messagingSenderId: '372550702977',
     projectId: 'ulmo-ce75c',
